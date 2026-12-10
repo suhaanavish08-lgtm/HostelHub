@@ -4,6 +4,15 @@ About the Project
 HostelHub is a web-based hostel management system designed to make hostel activities easier and more organized. It provides a single platform for students, wardens, and administrators to manage hostel-related information.
 **Stack:** React 19 + Vite · JavaScript · Tailwind CSS 4 · React Router · Lucide icons · Recharts · **Supabase** (PostgreSQL, Auth, Storage, Realtime, Edge Functions).
 
+Features
+Student
+View available hostels and rooms.
+Apply for hostel accommodation.
+Check application and room allocation status.
+View fee details.
+Raise complaints.
+
+
 ---
 
 ## 1. Quick start
