@@ -1,0 +1,18 @@
+<!doctype html>                                     <!-- tells the browser this is a modern HTML5 page -->
+<html lang="en">                                    <!-- start of the page; the text is in English -->
+  <head>                                            <!-- settings and links the browser needs; nothing here is shown on the page -->
+    <meta charset="UTF-8" />                        <!-- use UTF-8 so symbols like ₹ and — display correctly -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />  <!-- the small house icon in the browser tab (public/favicon.svg) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />  <!-- fit the page to phone screens instead of shrinking it -->
+    <meta name="description" content="HostelHub – a smarter way to manage campus living: rooms, complaints, fees and notices in one place." />  <!-- short summary shown by Google -->
+    <meta name="theme-color" content="#f4f0e8" />   <!-- colours the phone browser's address bar cream to match the site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />  <!-- start connecting to Google Fonts early so fonts load faster -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />  <!-- same, for the server that sends the font files -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />  <!-- loads the two fonts: Inter (all text) and Instrument Serif (the italic "campus living.") -->
+    <title>HostelHub – Smart Hostel Management System</title>  <!-- the text shown on the browser tab -->
+  </head>                                           <!-- end of settings -->
+  <body>                                            <!-- the visible part of the page -->
+    <div id="root"></div>                           <!-- empty box: React draws the WHOLE app inside this div (see src/main.jsx) -->
+    <script type="module" src="/src/main.jsx"></script>  <!-- starts the app: loads src/main.jsx, which renders <App /> into #root -->
+  </body>                                           <!-- end of the visible part -->
+</html>                                             <!-- end of the page -->
