@@ -28,7 +28,26 @@ import Announcements from './pages/shared/Announcements'
 import Notifications from './pages/shared/Notifications'
 import Profile from './pages/shared/Profile'
 
-// Warden & admin pages → added by Member 4
+// Warden pages
+import WardenOverview from './pages/warden/WardenOverview'
+
+// Admin pages
+import AdminOverview from './pages/admin/AdminOverview'
+import HostelsRooms from './pages/admin/HostelsRooms'
+import UsersPage from './pages/admin/UsersPage'
+import WardenAssignments from './pages/admin/WardenAssignments'
+import FeesAdmin from './pages/admin/FeesAdmin'
+import Reports from './pages/admin/Reports'
+import ContactMessages from './pages/admin/ContactMessages'
+
+// Pages shared by more than one role
+import ComplaintDetail from './pages/shared/ComplaintDetail'
+import ManageComplaints from './pages/shared/ManageComplaints'
+import ManageApplications from './pages/shared/ManageApplications'
+import ManageRooms from './pages/shared/ManageRooms'
+import Residents from './pages/shared/Residents'
+import Visitors from './pages/shared/Visitors'
+import MaintenanceStaff from './pages/shared/MaintenanceStaff'
 
 export default function App() {
   if (!isSupabaseConfigured) return <SetupNotice />          // .env missing → explain how to fix it
@@ -53,14 +72,51 @@ export default function App() {
           <Route path="fees" element={<StudentFees />} />
           <Route path="complaints" element={<StudentComplaints />} />
           <Route path="complaints/new" element={<NewComplaint />} />
-          {/* complaints/:id (complaint detail) → added by Member 4 */}
+          <Route path="complaints/:id" element={<ComplaintDetail />} />
           <Route path="announcements" element={<Announcements />} />
           <Route path="notifications" element={<Notifications />} />
           <Route path="profile" element={<Profile />} />
         </Route>
       </Route>
 
-      {/* Warden & admin pages → added by Member 4 */}
+      {/* ---------- Warden ---------- */}
+      <Route element={<ProtectedRoute roles={['warden']} />}>
+        <Route path="/warden" element={<DashboardLayout />}>
+          <Route index element={<WardenOverview />} />
+          <Route path="applications" element={<ManageApplications />} />
+          <Route path="rooms" element={<ManageRooms />} />
+          <Route path="students" element={<Residents />} />
+          <Route path="complaints" element={<ManageComplaints />} />
+          <Route path="complaints/:id" element={<ComplaintDetail />} />
+          <Route path="staff" element={<MaintenanceStaff />} />
+          <Route path="visitors" element={<Visitors />} />
+          <Route path="announcements" element={<Announcements />} />
+          <Route path="notifications" element={<Notifications />} />
+          <Route path="profile" element={<Profile />} />
+        </Route>
+      </Route>
+
+      {/* ---------- Admin ---------- */}
+      <Route element={<ProtectedRoute roles={['admin']} />}>
+        <Route path="/admin" element={<DashboardLayout />}>
+          <Route index element={<AdminOverview />} />
+          <Route path="hostels" element={<HostelsRooms />} />
+          <Route path="users" element={<UsersPage />} />
+          <Route path="wardens" element={<WardenAssignments />} />
+          <Route path="applications" element={<ManageApplications />} />
+          <Route path="allocations" element={<Residents />} />
+          <Route path="fees" element={<FeesAdmin />} />
+          <Route path="complaints" element={<ManageComplaints />} />
+          <Route path="complaints/:id" element={<ComplaintDetail />} />
+          <Route path="staff" element={<MaintenanceStaff />} />
+          <Route path="visitors" element={<Visitors />} />
+          <Route path="announcements" element={<Announcements />} />
+          <Route path="reports" element={<Reports />} />
+          <Route path="messages" element={<ContactMessages />} />
+          <Route path="notifications" element={<Notifications />} />
+          <Route path="profile" element={<Profile />} />
+        </Route>
+      </Route>
 
       <Route path="*" element={<NotFound />} />                {/* any other URL */}
     </Routes>
