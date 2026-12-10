@@ -1,5 +1,5 @@
 # HostelHub – Smart Hostel Management System
-
+A 
 
 **Stack:** React 19 + Vite · JavaScript · Tailwind CSS 4 · React Router · Lucide icons · Recharts · **Supabase** (PostgreSQL, Auth, Storage, Realtime, Edge Functions).
 
