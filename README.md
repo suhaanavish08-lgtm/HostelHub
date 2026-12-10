@@ -22,6 +22,15 @@ Handle complaints and maintenance.
 
 Manage visitors.
 
+Admin
+
+Manage students and wardens.
+
+Manage hostels and rooms.
+
+Assign wardens.
+
+Manage fees and view reports.
 ---
 
 ## 1. Quick start
