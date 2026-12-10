@@ -1,6 +1,7 @@
 # HostelHub – Smart Hostel Management System
-A full-stack web app for campus hostels:students find and apply for rooms,raise complaints with photos and pay fees,wardens manage only their own hostels,and administrators run the whole campus.
+About the Project
 
+HostelHub is a web-based hostel management system designed to make hostel activities easier and more organized. It provides a single platform for students, wardens, and administrators to manage hostel-related information.
 **Stack:** React 19 + Vite · JavaScript · Tailwind CSS 4 · React Router · Lucide icons · Recharts · **Supabase** (PostgreSQL, Auth, Storage, Realtime, Edge Functions).
 
 ---
