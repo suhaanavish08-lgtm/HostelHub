@@ -11,7 +11,15 @@ Apply for hostel accommodation.
 Check application and room allocation status.
 View fee details.
 Raise complaints.
+Warden
 
+Manage hostel rooms and residents.
+
+Review student applications.
+
+Handle complaints and maintenance.
+
+Manage visitors.
 
 ---
 
